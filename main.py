@@ -13,9 +13,9 @@ app.add_middleware(
       allow_headers=["*"],
 )
 
-# @app.get('/')
-# async def read_root():
-#     return {"Hello": "World"}
+@app.get("/")
+async def read_root():
+    return {"Hello": "World"}
 
 # @app.get("/user/{id}")
 # async def read_user(id: str):
